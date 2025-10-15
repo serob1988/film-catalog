@@ -1,1 +1,90 @@
-/* You can add global styles to this file, and also import other style files */
+@import "~bootstrap/dist/css/bootstrap.min.css";
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+  font-family: 'Roboto', sans-serif;
+  background-color: #f8f9fa;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.navbar-brand i {
+  font-size: 1.5rem;
+}
+
+.card:hover {
+  transition: transform 0.15s ease-in-out;
+  transform: translateY(-2px);
+}
+
+.modal-fixed {
+  max-width: 900px;
+  width: 900px;
+  max-width: calc(100vw - 32px);
+}
+
+.movie-modal {
+  min-height: 520px;
+  position: relative;
+}
+
+@media (max-width: 768px) {
+  .modal-fixed {
+    width: auto;
+    margin: 0 16px;
+    max-width: calc(100vw - 32px);
+  }
+  .movie-modal {
+    min-height: auto;
+  }
+}
+
+.close-btn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: rgba(255, 255, 255, 0.9);
+  border: none;
+  font-size: 1.1rem;
+  z-index: 10;
+  opacity: 1;
+  color: #000;
+  filter: none;
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.poster-container { flex-shrink: 0; width: 220px; }
+.movie-poster {
+  width: 220px;
+  height: 330px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.movie-info { max-width: 500px; }
+.movie-title { font-size: 1.5rem; font-weight: 700; color: #1e1e1e; margin-bottom: 8px; }
+.movie-year { font-size: 1.1rem; color: #777; margin-bottom: 16px; }
+.movie-overview { font-size: 1rem; line-height: 1.6; color: #333; margin-bottom: 12px; }
+.rating { display: flex; align-items: center; justify-content: flex-start; color: #ffb400; font-weight: 600; font-size: 1rem; }
+.rating i { margin-right: 6px; }
+
+@media (max-width: 768px) {
+  .modal-body { flex-direction: column !important; text-align: center; }
+  .poster-container { width: 70%; max-width: 260px; margin: 0 auto; }
+  .movie-poster { width: 100%; height: auto; max-height: 50vh; }
+  .movie-info { margin-top: 12px; }
+}

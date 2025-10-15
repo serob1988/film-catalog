@@ -1,0 +1,21 @@
+<button type="button" class="close-btn" data-bs-dismiss="modal">
+  <i class="bi bi-x-lg"></i>
+  <span class="visually-hidden">Close</span>
+</button>
+
+<div class="modal-body d-flex flex-column flex-md-row align-items-center gap-4">
+  <div class="poster-container">
+    <img [src]="movie.poster" alt="{{ movie.title }}" class="img-fluid movie-poster rounded shadow-sm" />
+  </div>
+
+  <div class="movie-info text-center text-md-start flex-grow-1">
+    <h3 class="movie-title">{{ movie.title }}</h3>
+    <p class="movie-year">{{ movie.releaseDate | date: 'yyyy' }}</p>
+    <p class="movie-overview">{{ movie.overview }}</p>
+
+    <div class="rating mt-3">
+      <i class="bi bi-star-fill"></i>
+      <span class="value">{{ movie.rating | number: '1.1-1' }}</span>
+    </div>
+  </div>
+</div>

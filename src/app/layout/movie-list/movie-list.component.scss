@@ -1,0 +1,16 @@
+.movie-card {
+  cursor: pointer;
+  border-radius: 8px;
+  overflow: hidden;
+
+  .card-img-top {
+    height: 220px;
+    object-fit: cover;
+  }
+}
+
+@media (max-width: 576px) {
+  .movie-card .card-img-top {
+    height: 200px;
+  }
+}
